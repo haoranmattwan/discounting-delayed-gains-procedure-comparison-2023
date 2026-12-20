@@ -1,55 +1,29 @@
-# Python
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv/
-env/
+# Only the research materials listed below are shared.
+*
+!/.gitignore
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/renv.lock
 
-# R
-.Rhistory
-.RData
-.Rproj.user/
-renv/library/
-renv/staging/
+!/Analysis/
+!/Analysis/Analysis.R
+!/Analysis/DataTrim.R
+!/Analysis/Function.R
 
-# OS / Editor specific
-.DS_Store
-._*
-.vscode/
+!/Figures/
+!/Figures/Figure-01-Adjusting-Amount.jpeg
+!/Figures/Figure-02-MCQ.jpeg
+!/Figures/Figure-03-Discounting-Distributions.jpeg
 
-# Generated Quarto and notebook caches
-/.quarto/
-**/.quarto/
-**/*_cache/
+!/Presentation/
 
-# Participant-level and analysis data (available from the authors on request)
-/Analysis/AdjAmt_MCQ.csv
-/R Code/Data/*.csv
-/R Code/Data/*.xls
-/R Code/Data/*.xlsx
+!/Presentation/BBC Talk/
+!/Presentation/BBC Talk/Presentation.pptx
 
-# Local drafting and administrative records
-/Manuscript/
-/Wan et al., 2023.pdf
-/Presentation/SQAB/previous/
-/Presentation/SQAB/receipts.pdf
-/Presentation/SQAB/*Expense*
-/Presentation/SQAB/*travel fund*
-/Presentation/SQAB/*REC_*
-/Presentation/SQAB/Nevin award.doc
-/Gain.Rproj
-/Presentation/BBC Talk/BBC Talk.pptx
-/Presentation/BBC Talk/Untitled.Rmd
-/Presentation/BBC Talk/plot/
-/Presentation/BBC Talk/script.docx
-/Presentation/Lab Talk/Comparison of the Adjusting-Amount Procedure and the Monetary.pptx
-/Presentation/Lab Talk/Wan_shortpresent.pptx
-/Presentation/Lab Talk/lab talk.pptx
-/Presentation/SQAB/SQAB 2022_Program-full.pdf
-/Presentation/SQAB/Wan_sqab2022_talk_noted.pptx
-/Presentation/SQAB/abstract, Mar30 (JM).docx
-/Presentation/SQAB/plot.Rmd
-/R Code/
-/tmp/
-/analysis_Py_files/
+!/Presentation/Lab Talk/
+!/Presentation/Lab Talk/Presentation.pptx
 
+!/Presentation/SQAB 2022/
+!/Presentation/SQAB 2022/Poster.pptx
+!/Presentation/SQAB 2022/Presentation.pptx

@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-message: "Please cite the peer-reviewed article below when using this repository."
-title: "Analysis companion: Comparing delay-discounting procedures"
+message: "Please cite the article below."
+title: "R analyses for Individual Differences in Degree of Discounting"
 type: software
 authors:
   - family-names: Wan
     given-names: Haoran
 repository-code: "https://github.com/haoranmattwan/discounting-delayed-gains-procedure-comparison-2023"
+url: "https://github.com/haoranmattwan/discounting-delayed-gains-procedure-comparison-2023"
 license: MIT
 preferred-citation:
   type: article
-  title: "Individual differences in degree of discounting: Do different procedures and measures assess the same construct?"
   authors:
     - family-names: Wan
       given-names: Haoran
@@ -17,8 +17,11 @@ preferred-citation:
       given-names: Joel
     - family-names: Green
       given-names: Leonard
-  doi: "10.1016/j.beproc.2023.104864"
+  title: "Individual differences in degree of discounting: Do different procedures and measures assess the same construct?"
   journal: "Behavioural Processes"
   volume: 208
+  start: 104864
   year: 2023
-  start: "104864"
+  date-published: 2023-03-30
+  doi: "10.1016/j.beproc.2023.104864"
+  url: "https://doi.org/10.1016/j.beproc.2023.104864"
